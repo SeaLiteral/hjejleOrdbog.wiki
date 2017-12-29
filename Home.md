@@ -1,6 +1,6 @@
 Welcome to the hjejleOrdbog wiki!
- * [[#English documentation]]
- * [[#Dokumentation på dansk]]
+ * [[Home#English documentation]]
+ * [[Home#Dokumentation på dansk]]
 
 # HjeleOrbog documentation
 The documentation is quite work-in-progress, so sorry if the two languages aren't completely synchronised.
